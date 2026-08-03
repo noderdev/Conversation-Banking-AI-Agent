@@ -1,0 +1,4 @@
+openai-agents==0.2.2
+openai==1.109.1
+pydantic==2.13.4
+python-dotenv==1.2.2
